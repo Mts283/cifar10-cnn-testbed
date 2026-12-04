@@ -1,0 +1,20 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Caché de Python y Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Dataset descargado automáticamente (CIFAR-10 ~170 MB)
+data/
+
+# Resultados de corridas y checkpoints pesados (.pt)
+runs/
+
+# Directorio temporal de seguimiento interno
+.superpowers/
+docs/superpowers/
